@@ -1,0 +1,96 @@
+# The Dark Knight Falls — Gotham Noir btop Theme
+# Gotham Midnight Ink, Wet Slate Alley, Utility Ochre, Signal Gold & Blood on Rain
+
+# Main background
+theme[main_bg]="#0c1118"
+
+# Main text color
+theme[main_fg]="#d6d8db"
+
+# Title color for boxes
+theme[title]="#f4f6f8"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#e3bc4b"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#243447"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#f4f6f8"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#56606b"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#d6d8db"
+
+# Background color of the percentage meters
+theme[meter_bg]="#171f29"
+
+# Misc colors for processes box
+theme[proc_misc]="#788a99"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#c49e38"
+theme[mem_box]="#6b8cae"
+theme[net_box]="#638977"
+theme[proc_box]="#788a99"
+
+# Box divider line and small boxes line color
+theme[div_line]="#243447"
+
+# Temperature graph color (Crime Alley Moss -> Utility Ochre -> Siren Red)
+theme[temp_start]="#638977"
+theme[temp_mid]="#c49e38"
+theme[temp_end]="#d44848"
+
+# CPU graph colors (Cape Slate Blue -> Utility Ochre -> Signal Gold)
+theme[cpu_start]="#6b8cae"
+theme[cpu_mid]="#c49e38"
+theme[cpu_end]="#e3bc4b"
+
+# Mem/Disk free meter
+theme[free_start]="#4d6b5e"
+theme[free_mid]="#638977"
+theme[free_end]="#8fa3b5"
+
+# Mem/Disk cached meter
+theme[cached_start]="#4a647f"
+theme[cached_mid]="#6b8cae"
+theme[cached_end]="#8fa3b5"
+
+# Mem/Disk available meter
+theme[available_start]="#c49e38"
+theme[available_mid]="#e3bc4b"
+theme[available_end]="#d44848"
+
+# Mem/Disk used meter (Steel Blue -> Utility Ochre -> Blood on Rain)
+theme[used_start]="#6b8cae"
+theme[used_mid]="#c49e38"
+theme[used_end]="#a83232"
+
+# Download graph colors (Utility Ochre -> Signal Gold -> Siren Red)
+theme[download_start]="#c49e38"
+theme[download_mid]="#e3bc4b"
+theme[download_end]="#d44848"
+
+# Upload graph colors (Cape Slate Blue -> Lightning Blue -> Steel Blue)
+theme[upload_start]="#4a647f"
+theme[upload_mid]="#6b8cae"
+theme[upload_end]="#8fa3b5"
+
+# Process box color gradient
+theme[process_start]="#6b8cae"
+theme[process_mid]="#c49e38"
+theme[process_end]="#d44848"
+
+# Graph gradient colors
+theme[gradient_color_0]="#0c1118"
+theme[gradient_color_1]="#131a24"
+theme[gradient_color_2]="#171f29"
+theme[gradient_color_3]="#243447"
+theme[gradient_color_4]="#4a647f"
+theme[gradient_color_5]="#c49e38"
+theme[gradient_color_6]="#e3bc4b"
+theme[gradient_color_7]="#f4f6f8"

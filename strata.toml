@@ -1,0 +1,21 @@
+# The Dark Knight Falls — Custom Strata File Manager Palette
+# Strata follows Omarchy live via ~/.config/strata/settings.toml (mode = "omarchy"),
+# and this standalone palette registers "The Dark Knight Falls" in Strata's Your Themes library.
+
+[[themes]]
+id = "the-dark-knight-falls"
+name = "The Dark Knight Falls"
+background = "#0c1118"
+surface = "#131a24"
+text = "#d6d8db"
+accent = "#c49e38"
+danger = "#d44848"
+muted = "#171f29"
+highlight = "#243447"
+border = "#56606b"
+dim_text = "#788a99"
+syntax_keyword = "#c49e38"
+syntax_string = "#638977"
+syntax_constant = "#e3bc4b"
+syntax_type = "#6b8cae"
+syntax_preprocessor = "#d44848"

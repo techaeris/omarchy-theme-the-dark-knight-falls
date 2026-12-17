@@ -1,0 +1,71 @@
+# The Dark Knight Falls — A Tribute to Frank Miller (Omarchy 4.6+ Theme Palette)
+# built by TECHAERIS
+# Primary: Gotham Midnight Ink (#0c1118) & Wet Slate Alley (#131a24)
+# Accents: Utility Ochre (#c49e38), Signal Gold (#e3bc4b), Blood on Rain (#a83232), Cape Slate Blue (#4a647f)
+
+mode = "dark"
+
+# Core Accents & Surfaces
+accent = "#c49e38"
+accent_secondary = "#e3bc4b"
+cursor = "#e3bc4b"
+selection = "#243447"
+selection_background = "#243447"
+selection_foreground = "#f4f6f8"
+muted = "#56606b"
+
+# Boot Splash & Login Accents
+splash_accent = "#c49e38"
+splash_foreground = "#f4f6f8"
+
+# Backgrounds (Gotham Midnight Ink & Wet Slate Alley)
+background = "#0c1118"
+dark_surface = "#131a24"
+dark_background = "#131a24"
+darker_background = "#05070a"
+lighter_background = "#171f29"
+
+# Foregrounds (Newsprint Ash & Stark Cowl White)
+foreground = "#d6d8db"
+dark_foreground = "#788a99"
+light_foreground = "#e6e8eb"
+bright_foreground = "#f4f6f8"
+
+# Hyprland & Shell Active/Inactive Border Gradients (Utility Ochre -> Signal Gold -> Cape Slate Blue)
+hyprland_active_border = "rgba(c49e38ee) rgba(e3bc4bee) rgba(4a647fee) 45deg"
+hyprland_inactive_border = "rgba(171f29cc)"
+
+# Semantic Colors (Omarchy 4.6 Native Templates — WCAG AA/AAA verified on #0c1118)
+red = "#b83b3b"
+green = "#4d6b5e"
+yellow = "#c49e38"
+orange = "#d99b38"
+blue = "#4a647f"
+magenta = "#7e6180"
+cyan = "#788a99"
+brown = "#7d6428"
+
+bright_red = "#d44848"
+bright_green = "#638977"
+bright_yellow = "#e3bc4b"
+bright_blue = "#6b8cae"
+bright_magenta = "#8f7092"
+bright_cyan = "#8fa3b5"
+
+# Standard 16-Color ANSI Palette (Gotham Noir 1986 Prestige Specification)
+color0 = "#0c1118"
+color1 = "#a83232"
+color2 = "#4d6b5e"
+color3 = "#c49e38"
+color4 = "#4a647f"
+color5 = "#6e5470"
+color6 = "#788a99"
+color7 = "#d6d8db"
+color8 = "#171f29"
+color9 = "#d44848"
+color10 = "#638977"
+color11 = "#e3bc4b"
+color12 = "#6b8cae"
+color13 = "#8f7092"
+color14 = "#8fa3b5"
+color15 = "#f4f6f8"

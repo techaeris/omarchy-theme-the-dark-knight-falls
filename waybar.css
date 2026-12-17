@@ -1,0 +1,11 @@
+/* The Dark Knight Falls — Waybar Gotham Noir Palette */
+@define-color background #0c1118;
+@define-color surface #131a24;
+@define-color foreground #d6d8db;
+@define-color bright_foreground #f4f6f8;
+@define-color accent #c49e38;
+@define-color accent_secondary #e3bc4b;
+@define-color selection #243447;
+@define-color muted #56606b;
+@define-color critical #d44848;
+@define-color border #171f29;

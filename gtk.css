@@ -1,0 +1,55 @@
+/* The Dark Knight Falls — GTK 3 & GTK 4 Gotham Noir Palette */
+@define-color background #0c1118;
+@define-color surface #131a24;
+@define-color raised_surface #171f29;
+@define-color cowl_shadow #243447;
+@define-color foreground #d6d8db;
+@define-color stark_white #f4f6f8;
+@define-color muted_slate #56606b;
+@define-color rain_steel #788a99;
+@define-color steel_blue #8fa3b5;
+@define-color utility_ochre #c49e38;
+@define-color signal_gold #e3bc4b;
+@define-color cape_slate #4a647f;
+@define-color lightning_blue #6b8cae;
+@define-color crime_moss #4d6b5e;
+@define-color bright_moss #638977;
+@define-color blood_crimson #a83232;
+@define-color siren_red #d44848;
+
+@define-color window_bg_color @background;
+@define-color window_fg_color @foreground;
+@define-color view_bg_color @background;
+@define-color view_fg_color @foreground;
+@define-color sidebar_bg_color @surface;
+@define-color sidebar_fg_color @foreground;
+@define-color headerbar_bg_color @surface;
+@define-color headerbar_fg_color @stark_white;
+@define-color headerbar_border_color alpha(@utility_ochre, 0.24);
+@define-color card_bg_color @raised_surface;
+@define-color card_fg_color @foreground;
+@define-color popover_bg_color @surface;
+@define-color popover_fg_color @foreground;
+@define-color dialog_bg_color @surface;
+@define-color dialog_fg_color @foreground;
+
+@define-color accent_bg_color @utility_ochre;
+@define-color accent_fg_color @background;
+@define-color accent_color @signal_gold;
+@define-color destructive_bg_color @blood_crimson;
+@define-color destructive_fg_color @stark_white;
+@define-color success_bg_color @crime_moss;
+@define-color success_fg_color @stark_white;
+@define-color warning_bg_color @signal_gold;
+@define-color warning_fg_color @background;
+@define-color error_bg_color @siren_red;
+@define-color error_fg_color @stark_white;
+
+@define-color theme_fg_color @foreground;
+@define-color theme_text_color @foreground;
+@define-color theme_bg_color @background;
+@define-color theme_base_color @background;
+@define-color theme_selected_bg_color @cowl_shadow;
+@define-color theme_selected_fg_color @stark_white;
+@define-color insensitive_fg_color @muted_slate;
+@define-color borders alpha(@utility_ochre, 0.24);

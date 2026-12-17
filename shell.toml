@@ -1,0 +1,126 @@
+# The Dark Knight Falls — Omarchy 4.6 Shell Theme (Bar, Launcher, Menus, Notifications, Lockscreen, OSD)
+# Gotham Midnight Ink & Wet Slate Alley surfaces, Newsprint Ash typography,
+# Utility Ochre & Signal Gold accents, Cowl Shadow selections, and Siren Red alerts.
+
+[bar]
+background       = "#0c1118"
+background-alpha = 0.94
+text             = "#d6d8db"
+active           = "#c49e38"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+active-border            = "rgba(c49e38ee) rgba(e3bc4bee) rgba(4a647fee) 45deg"
+active-border-foreground = "rgba(c49e38ee) rgba(e3bc4bee) 45deg"
+
+[controls]
+normal-color        = "#d6d8db"
+normal-fill-alpha   = 0.05
+normal-border       = "#56606b"
+normal-border-width = 1
+normal-border-alpha = 0.38
+
+hover-cursor-color        = "#e3bc4b"
+hover-cursor-fill-alpha   = 0.12
+hover-cursor-border       = "#c49e38"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.55
+
+focus-color        = "#c49e38"
+focus-fill-alpha   = 0.14
+focus-border       = "#e3bc4b"
+focus-border-width = 1
+focus-border-alpha = 0.65
+
+selected-color        = "#243447"
+selected-fill-alpha   = 0.64
+selected-border       = "#c49e38"
+selected-border-width = 1
+selected-border-alpha = 0.85
+
+pressed-fill-alpha   = 0.30
+selection-fill-alpha = 0.52
+
+[popups]
+background       = "#131a24"
+background-alpha = 0.96
+text             = "#d6d8db"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+
+[tooltip]
+background       = "#131a24"
+background-alpha = 0.97
+text             = "#f4f6f8"
+border           = "hyprland.active-border-foreground"
+border-alpha     = 1.0
+
+[notifications]
+background       = "#131a24"
+background-alpha = 0.96
+text             = "#d6d8db"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+countdown        = "#c49e38"
+
+[launcher]
+background                = "#0c1118"
+background-alpha          = 0.96
+text                      = "#d6d8db"
+border                    = "hyprland.active-border"
+border-alpha              = 1.0
+scrim                     = "#05070a"
+scrim-alpha               = 0.68
+selected-background       = "#243447"
+selected-background-alpha = 0.72
+selected-text             = "#f4f6f8"
+selected-border           = "#c49e38"
+selected-border-alpha     = 0.85
+
+[menu]
+background                = "#0c1118"
+background-alpha          = 0.96
+text                      = "#d6d8db"
+border                    = "hyprland.active-border-foreground"
+border-alpha              = 1.0
+scrim                     = "#05070a"
+scrim-alpha               = 0.68
+selected-background       = "#243447"
+selected-background-alpha = 0.72
+selected-text             = "#f4f6f8"
+selected-border           = "#e3bc4b"
+selected-border-alpha     = 0.78
+
+[polkit]
+background       = "#131a24"
+background-alpha = 0.98
+text             = "#d6d8db"
+text-error       = "#d44848"
+border           = "hyprland.active-border"
+border-error     = "#a83232"
+border-alpha     = 1.0
+scrim            = "#05070a"
+scrim-alpha      = 0.72
+accent           = "#c49e38"
+
+[lock]
+background       = "#0c1118"
+background-alpha = 0.88
+text             = "#f4f6f8"
+placeholder      = "#56606b"
+text-error       = "#d44848"
+border           = "rgba(c49e38ee) rgba(e3bc4bee) 45deg"
+border-active    = "hyprland.active-border"
+border-error     = "#a83232"
+border-alpha     = 1.0
+selection        = "#c49e38"
+selection-alpha  = 0.45
+
+[image-picker]
+text                    = "#d6d8db"
+selected-border         = "#c49e38"
+selected-border-alpha   = 1.0
+unselected-border       = "#56606b"
+unselected-border-alpha = 0.38
