@@ -28,15 +28,16 @@ omarchy-theme-install https://github.com/techaeris/omarchy-theme-the-dark-knight
 
 **The Dark Knight Falls — A Tribute to Frank Miller** brings the stark chiaroscuro inks, heavy comic-panel gutters, rain-slicked steel shadows, and utility-belt ochre highlights of Frank Miller's iconic 1986 graphic novel aesthetic to **Omarchy 4.6+**. Every color in [`colors.toml`](colors.toml) is validated to WCAG AA/AAA contrast standards via `omarchy agent look theme`—anchoring the desktop in **Gotham Midnight Ink** (`#0c1118`), **Wet Slate Alley** (`#131a24`), **Newsprint Ash** (`#d6d8db`), **Stark Cowl White** (`#f4f6f8`), **Utility Ochre** (`#c49e38`), **Signal Gold** (`#e3bc4b`), **Cowl Shadow** (`#243447`), **Cape Slate Blue** (`#4a647f`), and **Blood on Rain** (`#a83232`).
 
-Built natively on Omarchy 4.6's `colors.toml` template engine—shipping **zero `.lua` or terminal config overrides**—so `omarchy-theme-install` applies cleanly without dropped files.
+Built natively on Omarchy 4.6's `colors.toml` template engine—shipping **zero `.lua` or terminal config overrides**—so both `omarchy-theme-install` and `./install.sh` apply cleanly without dropped files.
 
 ### What Is Themed
 
 - **Omarchy 4.6 Native Palette ([`colors.toml`](colors.toml)):** Drives Hyprland `45deg` active border gradients (`Utility Ochre → Signal Gold → Cape Slate Blue`), inactive borders, **Ghostty**, **Alacritty**, **Foot**, **Kitty**, **Neovim**, **Helix**, **VS Code**, **Qt**, **Obsidian**, **fcitx5**, and RGB keyboard backlighting directly via Omarchy's template system.
 - **Omarchy 4.6 Shell & Waybar ([`shell.toml`](shell.toml), [`waybar.css`](waybar.css)):** Skins the top bar, app launcher, Omarchy menu, notifications, OSD, polkit dialogs, carousel background switcher, and lockscreen with Gotham Midnight Ink & Wet Slate Alley surfaces, Cowl Shadow selections, and Utility Ochre focus rings.
 - **System Monitors, Browsers & Icons ([`btop.theme`](btop.theme), [`chromium.theme`](chromium.theme), [`icons.theme`](icons.theme)):** Dedicated Gotham Midnight Ink, Utility Ochre, Cape Slate Blue & Siren Red telemetry graphs for `btop`, matching Chromium/Helium browser chrome (`12,17,24`), and `Yaru-yellow` icon tinting.
-- **GTK 3 & GTK 4 ([`gtk.css`](gtk.css)):** Cohesive Gotham Midnight Ink views, Wet Slate Alley cards, Cowl Shadow selections, and Utility Ochre accents across GTK dialogs and applications.
+- **GTK 3 & GTK 4 ([`gtk.css`](gtk.css) + optional sync hook):** Cohesive Gotham Midnight Ink views, Wet Slate Alley cards, Cowl Shadow selections, and Utility Ochre accents across GTK dialogs and applications.
 - **File Managers (Strata & Flea):** Live **Omarchy Quattro** theme sync out of the box for both **Strata** and **Flea**, plus a standalone [`strata.toml`](strata.toml) custom palette for Strata's theme library.
+- **2 Optional Lockscreen Explorer Presets ([`lock-designs/DarkKnightIssue.qml`](lock-designs/DarkKnightIssue.qml) & [`lock-designs/DarkKnightNoir.qml`](lock-designs/DarkKnightNoir.qml)):** A centered **Prestige-Comic Masthead** clock card with date & live weather, and an **Asymmetric Bottom-Left Gotham Noir** layout aligned with the offset typography column.
 - **Optional Extras ([`cursors/TDKF-Gotham-Ochre/`](cursors/TDKF-Gotham-Ochre/) & [`fastfetch/`](fastfetch/)):** Dual multi-size XCursor (`24`, `32`, `48` px) + native SVG Hyprcursor (`*.hlc`) pack with sharp angular bat-wing pointers and an **8-frame rotating yellow-and-black Bat-Signal searchlight** spinner, plus a custom **Lightning-Bat** Fastfetch layout.
 
 ---
@@ -55,6 +56,16 @@ Built natively on Omarchy 4.6's `colors.toml` template engine—shipping **zero 
   <img src="assets/fastfetch-showcase.webp" alt="Ghostty + Fastfetch The Dark Knight Falls Lightning-Bat Showcase" width="88%" />
   <br />
   <em>Ghostty + Fastfetch showcasing the Frank Miller-inspired Lightning-Bat ASCII emblem and Gotham Midnight Ink palette</em>
+</div>
+
+<br />
+
+| Optional Lockscreen — Prestige Issue Masthead (`DarkKnightIssue.qml`) | Optional Lockscreen — Bottom-Left Noir (`DarkKnightNoir.qml`) |
+| :---: | :---: |
+| ![DarkKnightIssue Lockscreen](assets/lockscreen-issue-preview.webp) | ![DarkKnightNoir Lockscreen](assets/lockscreen-noir-preview.webp) |
+
+<div align="center">
+  <em>Two optional <a href="#optional-lockscreens-lockscreen-explorer">Lockscreen Explorer presets</a>: Centered Prestige-Comic Masthead over Splash Plate 24 &amp; Asymmetric Bottom-Left Gotham Noir over Plate 02</em>
 </div>
 
 ### Wallpaper Previews
@@ -109,7 +120,7 @@ Built natively on Omarchy 4.6's `colors.toml` template engine—shipping **zero 
 
 ## Wallpaper Collection (`28 × 2880×1800` @ `400 DPI`, 0% Cropped, Zero Distortion)
 
-Every master wallpaper in [`backgrounds/`](backgrounds/) is rendered at exact `2880×1800` (16:10) with `400 DPI` metadata using **strict aspect-ratio containment**—guaranteeing zero stretching, squishing, or cropping across portrait, 4:3, 5:4, 16:10, 16:9, and 3.58:1 panoramic source artwork.
+Every master wallpaper in [`backgrounds/`](backgrounds/) is rendered at exact `2880×1800` (16:10) with `400 DPI` metadata via [`scripts/generate-wallpapers.py`](scripts/generate-wallpapers.py) using **strict aspect-ratio containment**—guaranteeing zero stretching, squishing, or cropping across portrait, 4:3, 5:4, 16:10, 16:9, and 3.58:1 panoramic source artwork.
 
 ### 22 × Offset Comic-Plate Masters (`tdkf_01`–`tdkf_22`)
 A 60% framed comic panel bound in a heavy `#05070a` black ink border enclosing a crisp 1px Utility Ochre (`#c49e38`) inner hairline rule—alternating **Artwork Left / Typography Right** on odd plates and **Artwork Right / Typography Left** on even plates—over a deep Gotham Midnight Ink (`#0c1118`) canvas with matte vintage newsprint paper grain and fine outer-margin ink crosshatching, paired with a minimal bat emblem, condensed 3-line stacked `THE / DARK KNIGHT / FALLS`, `A TRIBUTE TO FRANK MILLER`, sequential `PLATE XX // GOTHAM NOIR`, and `built by TECHAERIS`:
@@ -142,6 +153,57 @@ A 60% framed comic panel bound in a heavy `#05070a` black ink border enclosing a
 ### 6 × Full-Width Centered "Splash Page" Variants (`tdkf_23`–`tdkf_28`)
 Double-bordered wide centered splash frames with centered lower prestige title blocks and pure `#0c1118` outer perimeters engineered for wide and multi-monitor setups:
 - [`tdkf_23_splash_gotham_rain.png`](backgrounds/tdkf_23_splash_gotham_rain.png) · [`tdkf_24_splash_lightning_leap.png`](backgrounds/tdkf_24_splash_lightning_leap.png) · [`tdkf_25_splash_crime_alley_showdown.png`](backgrounds/tdkf_25_splash_crime_alley_showdown.png) · [`tdkf_26_splash_dark_knight_robin.png`](backgrounds/tdkf_26_splash_dark_knight_robin.png) · [`tdkf_27_splash_issue_one_bolt.png`](backgrounds/tdkf_27_splash_issue_one_bolt.png) · [`tdkf_28_splash_frank_miller_ink.png`](backgrounds/tdkf_28_splash_frank_miller_ink.png)
+
+---
+
+## Multi-Monitor & Ultrawide Auto-Adaptation
+
+All 28 master wallpapers are authored at `2880×1800` (16:10) with pure Gotham Midnight Ink (`#0c1118`) outer borders so 16:10 displays render natively untouched. On external **16:9**, **21:9**, **32:9** ultrawide, or rotated portrait monitors, [`scripts/adapt-wallpapers.sh`](scripts/adapt-wallpapers.sh) seamlessly extends the `#0c1118` edges with zero cropping or stretching:
+
+- **Dynamic Output Detection:** Queries active displays via `hyprctl monitors -j` (respecting resolution and rotation `transform`).
+- **Native Displays Untouched:** Monitors matching the wallpaper's native aspect ratio receive the original master directly.
+- **Seamless Borderless Edge Extension:** Caches adapted canvases in `~/.cache/omarchy-bg-adapted/`.
+- **Hook & Hotplug Integration:** Wired into `theme-set` and `bg-next` hooks automatically by `./install.sh`, with `--watch` support for Hyprland IPC monitor hotplug events:
+
+```bash
+# Adapt once for currently connected displays
+omarchy-adapt-wallpapers
+
+# Watch Hyprland IPC (.socket2.sock) for monitor hotplug events
+omarchy-adapt-wallpapers --watch
+```
+
+*(Requires `hyprctl`, `jq`, and ImageMagick `magick`; optional `socat` or `python3` for `--watch`.)*
+
+---
+
+## Optional Lockscreens (Lockscreen Explorer)
+
+Two optional custom lockscreen presets for Omarchy's **Lockscreen Explorer** plugin (`io.github.sirjul1337.lock-explorer`) are bundled in [`lock-designs/`](lock-designs/):
+
+| Variant | File | Lockscreen Explorer ID | Best Paired With |
+| :--- | :--- | :--- | :--- |
+| **Dark Knight Issue** *(Centered Prestige-Comic Masthead)* | [`lock-designs/DarkKnightIssue.qml`](lock-designs/DarkKnightIssue.qml) | `my-darkknightissue` | Centered Splash Page Variants & General Wallpapers |
+| **Dark Knight Noir** *(Asymmetric Bottom-Left Typography)* | [`lock-designs/DarkKnightNoir.qml`](lock-designs/DarkKnightNoir.qml) | `my-darkknightnoir` | Even Offset Comic Plates (Artwork Right / Typography Left) |
+
+### Installing the Optional Lockscreens
+
+```bash
+# 1. Copy one or both presets into Lockscreen Explorer's custom designs directory
+mkdir -p ~/.config/omarchy/lock-designs
+cp lock-designs/DarkKnightIssue.qml lock-designs/DarkKnightNoir.qml ~/.config/omarchy/lock-designs/
+
+# 2. Rescan custom designs in Lockscreen Explorer
+omarchy-shell lock rescanDesigns
+
+# 3. Activate your preferred variant
+omarchy-shell lock setDesign my-darkknightissue   # Centered Prestige Masthead
+omarchy-shell lock setDesign my-darkknightnoir    # Asymmetric Bottom-Left Noir
+
+# Optional: preview either variant without locking (press Esc to close)
+omarchy-shell lock previewDesign my-darkknightissue
+omarchy-shell lock previewDesign my-darkknightnoir
+```
 
 ---
 
@@ -188,13 +250,22 @@ omarchy branding about ~/.config/fastfetch/tdkf-bat.txt
 
 ## Installation
 
-### Native Omarchy 4.6+ One-Line Install
+### Option 1: Native Omarchy 4.6+ One-Line Install
 
 ```bash
 omarchy-theme-install https://github.com/techaeris/omarchy-theme-the-dark-knight-falls
 ```
 
 *(Because this theme uses Omarchy 4.6's native `colors.toml` template engine with zero `.lua` or terminal overrides, `omarchy-theme-install` installs the complete palette, shell styling, `btop.theme`, `chromium.theme`, `icons.theme`, `waybar.css`, and all 28 wallpapers cleanly out of the box.)*
+
+### Option 2: Full Installer Script (Adds Multi-Monitor Auto-Adaptation Hooks, GTK 3/4 Sync & Strata Palette)
+
+```bash
+git clone https://github.com/techaeris/omarchy-theme-the-dark-knight-falls.git
+cd omarchy-theme-the-dark-knight-falls
+./install.sh
+omarchy-theme-set the-dark-knight-falls
+```
 
 ### Cycling Wallpapers
 
@@ -206,11 +277,11 @@ omarchy-theme-install https://github.com/techaeris/omarchy-theme-the-dark-knight
 ## Artwork Attribution & Credits
 
 - **Original Artwork Attribution (Frank Miller):** All underlying comic artwork featured across the 28 wallpapers is curated from across the web as a non-commercial fan tribute, and **all art credit belongs to Frank Miller** (and the respective original copyright holders / DC Comics). Every artwork was mounted uncropped at `2880×1800` (`400 DPI`) with strict aspect-ratio preservation.
-- **Theme Engineering, Framing & Extras (`built by TECHAERIS`):** All theme configuration files, color palette definitions, offset prestige-comic framing and Noir Ink editions, `TDKF-Gotham-Ochre` XCursor/Hyprcursor pack (`cursors/TDKF-Gotham-Ochre/`), Lightning-Bat Fastfetch ASCII art (`fastfetch/`), and repository branding (`assets/tdkf-banner.png` & `assets/tdkf-logo.png`) were **built by Techaeris (Alex Hernandez)**.
+- **Theme Engineering, Framing & Extras (`built by TECHAERIS`):** All theme configuration files, color palette definitions, offset prestige-comic framing and Noir Ink pipeline (`scripts/generate-wallpapers.py`), multi-monitor adaptation scripts & hooks (`scripts/adapt-wallpapers.sh`, `install.sh`), `TDKF-Gotham-Ochre` XCursor/Hyprcursor pack (`cursors/TDKF-Gotham-Ochre/`), Lockscreen Explorer QML presets (`DarkKnightIssue.qml` & `DarkKnightNoir.qml`), Lightning-Bat Fastfetch ASCII art (`fastfetch/`), and repository branding (`assets/tdkf-banner.png` & `assets/tdkf-logo.png`) were **built by Techaeris (Alex Hernandez)**.
 
 ---
 
 ## License
 
-- **Theme Configuration & Bundled Original Assets ([MIT License](LICENSE)):** All theme configuration files, color palette definitions, TOML/CSS stylesheets, `TDKF-Gotham-Ochre` cursor suite (`cursors/TDKF-Gotham-Ochre/`), and `fastfetch` ASCII art (`fastfetch/`) are released under the **MIT License** ([`LICENSE`](LICENSE)).
+- **Theme Configuration & Bundled Original Assets ([MIT License](LICENSE)):** All theme configuration files, color palette definitions, TOML/CSS stylesheets, hooks, scripts, Lockscreen Explorer QML layouts (`lock-designs/`), `TDKF-Gotham-Ochre` cursor suite (`cursors/TDKF-Gotham-Ochre/`), and `fastfetch` ASCII art (`fastfetch/`) are released under the **MIT License** ([`LICENSE`](LICENSE)).
 - **Underlying Artwork:** The curated comic artwork remains the property of **Frank Miller** and respective copyright holders and is not covered by the MIT License.
