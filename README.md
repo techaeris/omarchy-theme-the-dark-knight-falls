@@ -246,6 +246,20 @@ fastfetch
 omarchy branding about ~/.config/fastfetch/tdkf-bat.txt
 ```
 
+### Custom ASCII Screensaver
+
+A custom Gotham Midnight Ink & Signal Gold UTF-8 block-art screensaver in [`screensaver/dark-knight.txt`](screensaver/dark-knight.txt) featuring a sharp 1986 Bat-Signal silhouette inside a searchlight crest and bold **`DARK KNIGHT`** block typography sized cleanly for Omarchy 4.6+'s native screensaver without wrapping.
+
+<div align="center">
+  <img src="assets/screensaver-preview.webp" alt="The Dark Knight Falls — Gotham Ink & Signal Gold Custom ASCII Screensaver Preview" width="100%" />
+</div>
+
+```bash
+mkdir -p ~/.config/omarchy/branding
+cp screensaver/dark-knight.txt ~/.config/omarchy/branding/screensaver.txt
+omarchy launch screensaver force
+```
+
 ---
 
 ## Installation
